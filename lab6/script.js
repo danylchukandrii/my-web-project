@@ -1,10 +1,12 @@
 console.log("JS connected!");
 
+
 const projects = [
   { id: 1, title: "Сайт-візитка", tech: "HTML/CSS" },
   { id: 2, title: "Todo App", tech: "JavaScript" },
   { id: 3, title: "Портфоліо", tech: "HTML/CSS/JS" }
 ];
+
 
 function createProjectCard(project) {
   return `
@@ -16,6 +18,7 @@ function createProjectCard(project) {
 }
 
 console.log(createProjectCard(projects[0]));
+
 
 const container = document.querySelector('#projects-container');
 
@@ -34,6 +37,7 @@ function renderProjects(list) {
 
 renderProjects(projects);
 
+
 const searchInput = document.querySelector('#search-input');
 
 if (searchInput) {
@@ -49,6 +53,7 @@ if (searchInput) {
   });
 }
 
+
 const themeBtn = document.querySelector('#theme-toggle');
 const bodyElement = document.body;
 
@@ -57,6 +62,7 @@ if (themeBtn) {
     bodyElement.classList.toggle('dark-theme');
   });
 }
+
 
 const openBtn = document.querySelector('#open-modal');
 const closeBtn = document.querySelector('#close-modal');
@@ -77,6 +83,7 @@ if (openBtn && closeBtn && modal) {
     }
   });
 }
+
 
 const form = document.querySelector('#contact-form');
 const nameInput = document.querySelector('#user-name');
