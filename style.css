@@ -1,48 +1,28 @@
 :root {
-  --primary-color: #0f0f0f;
+  --primary-color: #2563eb;
   --text-color: #1e293b;
   --bg-color: #f8fafc;
-}
-
-html {
-  font-size: 16px;
 }
 
 body {
   background-color: var(--bg-color);
   color: var(--text-color);
-  font-family: 'Inter', sans-serif;
-  font-size: 1rem;
+  font-family: sans-serif;
   line-height: 1.6;
-  margin: 0;
-}
-
-h1, h2, h3 {
-  font-family: 'Poppins', sans-serif;
-  color: var(--primary-color);
-  line-height: 1.2;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
 h1 {
-  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: var(--primary-color);
   margin-bottom: 10px;
 }
 
 h2 {
+  color: var(--primary-color);
   border-bottom: 2px solid var(--primary-color);
   padding-bottom: 5px;
-}
-
-header,
-main,
-footer {
-  max-width: 70ch;
-  margin: 0 auto;
-  padding: 0 1rem;
-}
-
-header {
-  padding-top: 20px;
 }
 
 nav {
@@ -53,18 +33,11 @@ nav a {
   color: var(--primary-color);
   text-decoration: none;
   margin-right: 15px;
-  font-weight: 600;
+  font-weight: bold;
 }
 
 nav a:hover {
   text-decoration: underline;
-}
-
-a:focus,
-button:focus,
-input:focus {
-  outline: 3px solid #000;
-  outline-offset: 2px;
 }
 
 section {
@@ -74,104 +47,6 @@ section {
 footer {
   margin-top: 40px;
   padding-top: 15px;
-  padding-bottom: 20px;
   border-top: 1px solid #cbd5e1;
-  font-size: 0.9rem;
-}
-
-/* Пошук та сітка проєктів */
-.search-box {
-  margin-bottom: 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-
-#search-input {
-  font-family: inherit;
-  font-size: 1rem;
-  padding: 0.5rem;
-  border: 1px solid #94a3b8;
-  border-radius: 6px;
-}
-
-.projects-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-}
-
-.project-card {
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 15px;
-}
-
-.project-card h3 {
-  margin-top: 0;
-}
-
-.empty {
-  grid-column: 1 / -1;
-  text-align: center;
-}
-
-/* Темна тема */
-body.dark-theme {
-  background-color: #111;
-  color: #fff;
-}
-
-body.dark-theme h1,
-body.dark-theme h2,
-body.dark-theme h3,
-body.dark-theme nav a {
-  color: #fff;
-}
-
-body.dark-theme h2 {
-  border-bottom-color: #fff;
-}
-
-body.dark-theme a {
-  color: #8ab4f8;
-}
-
-body.dark-theme .project-card {
-  border-color: #555;
-  background-color: #1c1c1c;
-}
-
-body.dark-theme #search-input {
-  background-color: #1c1c1c;
-  color: #fff;
-  border-color: #666;
-}
-
-body.dark-theme a:focus,
-body.dark-theme button:focus,
-body.dark-theme input:focus {
-  outline-color: #fff;
-}
-
-/* Модальне вікно */
-.modal {
-  display: none;
-}
-
-.modal.is-open {
-  display: flex;
-  position: fixed;
-  inset: 0;
-  align-items: center;
-  justify-content: center;
-  background: rgba(0, 0, 0, 0.6);
-}
-
-.modal-content {
-  background: #fff;
-  color: #111;
-  padding: 1.5rem;
-  border-radius: 8px;
-  width: min(90%, 28rem);
+  font-size: 0.9em;
 }
