@@ -1,11 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо — Андрій</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Вітаю на моєму першому сайті!</h1>
+
+  <header>
+    <h1>Андрій Данильчук</h1>
+    <nav>
+      <a href="#about">Про мене</a>
+      <a href="#skills">Навички</a>
+      <a href="#projects">Проєкти</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <button id="theme-toggle" type="button">Змінити тему</button>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Про мене</h2>
+      <p>Привіт! Я вивчаю веброзробку, створюю сучасні сайти та опановую роботу з HTML, CSS і Git.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Навички</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Git та GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Проєкти</h2>
+      <div class="search-box">
+        <label for="search-input">Пошук проєктів</label>
+        <input type="search" id="search-input" placeholder="Наприклад, JavaScript">
+      </div>
+      <div class="projects-container" id="projects-container"></div>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <p>GitHub: <a href="https://github.com/danylchukandrii" target="_blank">github.com/danylchukandrii</a></p>
+      <button id="open-modal" type="button">Контакти</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Андрій Данильчук</p>
+  </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button id="close-modal" type="button">Закрити</button>
+      <form id="contact-form">
+        <label for="user-name">Ваше ім'я</label>
+        <input type="text" id="user-name" placeholder="Наприклад, Олена">
+        <button type="submit">Надіслати</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

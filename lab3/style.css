@@ -1,4 +1,4 @@
-/* Частина 1: CSS-ресет та мобільні відступи */
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -29,7 +29,6 @@ h1, h2, h3 {
   color: var(--primary-color);
 }
 
-/* Частина 2: Гнучка навігація (Mobile First) */
 nav ul {
   display: flex;
   flex-direction: column;
@@ -45,7 +44,6 @@ nav a {
   font-weight: bold;
 }
 
-/* Частина 3: Адаптивна сітка проєктів (Grid) */
 .projects-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -65,7 +63,6 @@ nav a {
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* Планшети та ноутбуки (від 768px) */
 @media (min-width: 768px) {
   header {
     display: flex;
@@ -79,7 +76,6 @@ nav a {
   }
 }
 
-/* Великі екрани (від 1200px) */
 @media (min-width: 1200px) {
   main, header, footer {
     max-width: 1100px;
