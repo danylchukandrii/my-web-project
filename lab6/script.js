@@ -35,23 +35,46 @@ function renderProjects(list) {
     .join('');
 }
 
-renderProjects(projects);
-
-
 const searchInput = document.querySelector('#search-input');
+const sortBtn = document.querySelector('#sort-btn');
+
+let sortOrder = 'none';
+
+function updateProjects() {
+  const value = searchInput ? searchInput.value.trim().toLowerCase() : '';
+
+  let result = projects.filter(project =>
+    project.title.toLowerCase().includes(value) ||
+    project.tech.toLowerCase().includes(value)
+  );
+
+  if (sortOrder === 'asc') {
+    result.sort((a, b) => a.title.localeCompare(b.title, 'uk'));
+  } else if (sortOrder === 'desc') {
+    result.sort((a, b) => b.title.localeCompare(a.title, 'uk'));
+  }
+
+  renderProjects(result);
+}
 
 if (searchInput) {
-  searchInput.addEventListener('input', () => {
-    const value = searchInput.value.trim().toLowerCase();
+  searchInput.addEventListener('input', updateProjects);
+}
 
-    const filtered = projects.filter(project =>
-      project.title.toLowerCase().includes(value) ||
-      project.tech.toLowerCase().includes(value)
-    );
-
-    renderProjects(filtered);
+if (sortBtn) {
+  sortBtn.addEventListener('click', () => {
+    if (sortOrder === 'asc') {
+      sortOrder = 'desc';
+      sortBtn.textContent = 'Сортувати: Я–А';
+    } else {
+      sortOrder = 'asc';
+      sortBtn.textContent = 'Сортувати: А–Я';
+    }
+    updateProjects();
   });
 }
+
+updateProjects();
 
 
 const themeBtn = document.querySelector('#theme-toggle');
