@@ -14,10 +14,12 @@
   <header>
     <h1>Андрій Данильчук</h1>
     <nav>
-      <a href="#about">Про мене</a>
-      <a href="#skills">Навички</a>
-      <a href="#projects">Проєкти</a>
-      <a href="#contacts">Контакти</a>
+      <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#skills">Навички</a></li>
+        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
     </nav>
     <button id="theme-toggle" type="button">Змінити тему</button>
   </header>
@@ -42,6 +44,7 @@
       <div class="search-box">
         <label for="search-input">Пошук проєктів</label>
         <input type="search" id="search-input" placeholder="Наприклад, JavaScript">
+        <button id="sort-btn" type="button">Сортувати: А–Я</button>
       </div>
       <div class="projects-container" id="projects-container"></div>
     </section>
